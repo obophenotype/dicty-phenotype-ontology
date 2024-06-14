@@ -1,4 +1,4 @@
-defined_class	defined_class_label	anatomical_entity	anatomical_entity_label
+defined_class	defined_class_label	anatomy	anatomy label
 DDPHENO:0000002	aberrant standing slug morphology	DDANAT:0000007	standing slug
 DDPHENO:0000163	aberrant spore morphology	DDANAT:0000414	spore
 DDPHENO:0000216	aberrant spore coat morphology	DDANAT:0000112	spore coat
