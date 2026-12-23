@@ -2,6 +2,7 @@ id: ddpheno
 title: "Dicty Phenotype Ontology"
 github_org: obophenotype
 repo: dicty-phenotype-ontology
+git_main_branch: master
 report_fail_on: none
 use_dosdps: TRUE
 dosdp_tools_options: "--obo-prefixes=true --restrict-axioms-to=logical"
@@ -26,3 +27,6 @@ import_group:
     - id: pato
     - id: ddanat
 robot_java_args: '-Xmx8G'
+manage_import_declarations: false
+workflows:
+  - qc
